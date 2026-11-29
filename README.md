@@ -34,3 +34,4 @@ This is a prototype and should not be presented as certified safety training.
 # Blog posts
 
 * [Dev blog #1](https://github.com/XR-Course/blogposts/blob/main/XR-project/xr-devblog-01.md)
+* [Dev blog #1](https://github.com/XR-Course/blogposts/blob/main/XR-project/xr-devblog-02.md)
